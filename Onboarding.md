@@ -4,4 +4,6 @@ This page is the evolving list of steps to onboard somebody as an ASCENT team me
 
 2. If a person will require access to ITAR-restricted materials or access internal AMSAT resources - Furthermore, if a person has a need to access the ITAR-restricted material they will be asked to acknowledge their understanding of responsibilities under ITAR. [ITAR-EAR Acceptance Introduction](https://github.com/AMSAT-NA/ascent/blob/main/onboarding/itar_ear/ITAR-EAR%20Acceptance%20Introduction.docx) contains the required acknowledgement. [AMSAT Export Control Overview Paper](https://github.com/AMSAT-NA/ascent/blob/main/onboarding/itar_ear/AMSAT%20Export%20Control%20Overview%20Paper.docx) is a paper, perhaps a bit dated now, describing AMSAT's relationship with ITAR and EAR.
 
-[[Email Blurb]] - This is an email body sent to new volunteers to gain access to AMSAT information that is protected
+[[ITAR Email Blurb]] - This is an email body sent to new volunteers to gain access to AMSAT information that is protected
+
+[[Github Email Blurb]] - This is an email body sent to new volunteers to grant access to this Github repository
