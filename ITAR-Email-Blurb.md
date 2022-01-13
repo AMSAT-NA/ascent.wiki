@@ -18,5 +18,3 @@ There are probably other documents that will provided the needed proof, if neces
 Scanning and emailing is fine.  If you are uncomfortable sending any of this in open email, feel free to encrypt it with zip or pdf and send the key by another route (say text message to me).
 
 Thank you!
-
-Jonathan
