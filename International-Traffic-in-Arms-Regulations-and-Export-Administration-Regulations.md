@@ -13,3 +13,5 @@ ASCENT and Fox-Plus shall openly publish all “technology" on a publicly availa
 “Technology” is defined in [15 CFR Part 772](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-772) as:
 
 > Information necessary for the “development,” “production,” “use,” operation, installation, maintenance, repair, overhaul, or refurbishing (or other terms specified in ECCNs on the CCL that control “technology”) of an item.
+
+When communicating using a non-public medium, such as email or private mailing lists, it is imperative you ensure all recipients are considered a "US Person". Better yet, start a discussion in a public Github repository.
